@@ -1,6 +1,6 @@
 # Hi there, I'm Koshila 👋
 
-I'm a **Computer Science graduate** from the **University of Westminster** with a **Second Upper-Class degree**, passionate about building clean, efficient, and impactful software.  
+I'm a **Computer Science graduate** from the **University of Westminster** with a **Second Upper-Class honours**, passionate about building clean, efficient, and impactful software.  
 
 I specialize in **full-stack development**, **APIs**, **React**, **Node.js**, **TypeScript**, and **database design**, and I enjoy creating scalable, user-focused solutions.  
 
